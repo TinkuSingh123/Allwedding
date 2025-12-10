@@ -1,0 +1,5 @@
+services:
+  vendordb:
+    image: postgres
+volumes:
+  postgres_vendor:
